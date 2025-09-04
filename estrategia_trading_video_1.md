@@ -1,0 +1,6 @@
+La estrategia de trading principal se basa en identificar un impulso claro en el mercado, ya sea alcista o bajista, y establecer un punto de entrada en un nivel clave, como el 61.8% de un retroceso de Fibonacci. La operación más segura, denominada "original" o "punto de cambio", se ejecuta en el primer toque de este nivel, anticipando la continuación de la tendencia.
+
+El video introduce el concepto de "variantes" como opciones secundarias si se pierde la entrada inicial. La regla fundamental es que el punto de entrada o la zona de reacción nunca cambia, solo la forma de ejecución. Una variante común es el "retesteo", que consiste en operar cuando el precio vuelve a tocar la misma zona de reacción después del primer rebote. Otra variante es operar la "continuidad" de la tendencia, por ejemplo, con un patrón de velas 1x1, una vez que el punto de cambio ya ha sido confirmado.
+
+Se advierte que cuantas más velas pasen desde la operación original, menos segura será la variante. El video aconseja no complicar operativas que son claras y sencillas, ya que tener demasiadas variantes puede llevar a forzar operaciones y cometer errores. La recomendación final es dominar primero la estrategia original y más simple, ya que no se necesitan variantes para ser rentable, sino que deben usarse como un recurso secundario y con precaución.
+
